@@ -1,5 +1,8 @@
 The de facto choice for data scientists for practising and sharing various codes, quick prototyping, and exploratory analysis.
 
+File format
+- `.ipynb`: IPython Notebook
+
 # About
 - Born out of IPython in 2014
 - interactive web-based computational notebook
@@ -17,3 +20,5 @@ Kernels controls the system by running and introspecting users’ codes.
 ## documents
 Notebook documents are the self-contained documents of all the contents visible in the notebook. 
 Each document in the notebook has the kernel that controls it.
+
+
