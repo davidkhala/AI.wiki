@@ -1,3 +1,4 @@
 - created by Databricks
 - A 12B parameter model
 - based on the [EleutherAI](https://www.eleuther.ai/) [pythia](https://arxiv.org/abs/2304.01373)
+- Biased towards instruction-following dataset
