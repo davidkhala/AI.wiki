@@ -1,7 +1,7 @@
 The de facto choice for data scientists for practising and sharing various codes, quick prototyping, and Exploratory Data Analysis (EDA).
 
 File format
-- `.ipynb`: IPython Notebook
+- `.ipynb` = Interactive Python (IPython) Notebook
 
 # About
 - Born out of IPython in 2014
