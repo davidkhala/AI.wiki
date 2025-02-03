@@ -7,7 +7,8 @@ Top-P: Specifies the diversity of the model’s output.
 - Similar to temperature but more precise.
 
 Top-K: Sample from the top k tokens. 
-- Helps to speed up the generation process and can improve the quality of the generated text.
+- Limits the model's choices to the **K most likely next tokens** at each step of generation.
+- higher for stochastical
 
 Frequency Penalty
 - Reduce the likelihood of repeated words in a model line by penalizing words that are already used frequently.
