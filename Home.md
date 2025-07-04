@@ -1,6 +1,7 @@
 Welcome to the AI wiki!
 
 > how can we use Generative AI to disrupt our markets while not being disrupted ourselves? ---- MongoDB
+![image](https://github.com/user-attachments/assets/fb72a034-5277-4e98-b9c8-d94a44b45364)
 
 30 Nov 2022: ChatGPT is released
 
