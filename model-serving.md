@@ -5,3 +5,4 @@ scalable deployment of model
   - Monitor usage of model
 - integrate with Vector Search and Feature Store
 - Autoscaling
+- HADR
