@@ -1,8 +1,10 @@
 scalable deployment of model
 - Unified interface to manage all deployed models
-- governance
+  - Dashboards
+  - Admin endpoints
+- Governance
   - Secure data access
   - Monitor usage of model
-- integrate with Vector Search and Feature Store
+- Integrate with Vector Search and Feature Store
 - Autoscaling
 - HADR
