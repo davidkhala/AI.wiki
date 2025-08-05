@@ -8,3 +8,6 @@ indexes
 - modelscope.cn/mcp
   - 阿里社区
 - cursor directory
+
+Database
+- [for general jdbc connect](https://github.com/OpenLinkSoftware/mcp-jdbc-server)
