@@ -11,3 +11,7 @@ indexes
 
 Database
 - [for general jdbc connect](https://github.com/OpenLinkSoftware/mcp-jdbc-server)
+
+# Model Context Protocol (MCP)
+Model Context Protocol (MCP) is an open standard that enables AI models to interact with external tools and services through a unified interface. 
+## MCP servers
