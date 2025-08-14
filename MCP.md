@@ -15,4 +15,5 @@ Database
 # Model Context Protocol (MCP)
 Model Context Protocol (MCP) is an open standard that enables AI models to interact with external tools and services through a unified interface. 
 ## MCP servers
+[curated list of MCP servers](https://code.visualstudio.com/mcp) on the VS Code
 - [GitHub](https://github.com/davidkhala/github/wiki/MCP)
