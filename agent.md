@@ -2,10 +2,12 @@
 
 # Vendor
 - [google-adk](https://github.com/davidkhala/google/wiki/adk)
+- [Microsoft autogen](https://github.com/davidkhala/AI/tree/main/autogen)
+  - [source](https://github.com/microsoft/autogen)
+
 ## n8n
 
 
-## [Microsoft autogen](https://github.com/microsoft/autogen)
 
 
 ## LangChain
@@ -35,3 +37,13 @@ lightweight Java Agent framework (anotation)
 data app development framework
 - using DSL: AWEL(Agentic Workflow Expression Language)
 - support Generative BI
+
+
+# types
+LLM agent
+- utilize Large Language Models (LLMs) as their core engine to understand natural language, reason, plan, generate responses
+- It can dynamically decide how to proceed or which tools to use
+
+Workflow agent
+- control the execution flow of other agents in predefined, deterministic patterns without using an LLM for the flow control itself
+- perfect for structured processes needing **predictable execution**.
