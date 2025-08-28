@@ -1,3 +1,13 @@
+How Does an Agent Framework Let a Model Use Tools?
+1. The function signature is sent to model
+  - function body itself is not sent to the model
+  - signature is also known as **function schema**, **tool specification**
+    - It includes tool's name, desc, params(types,optional,mandatory)
+  - the signature is embedded in *system prompt* or in other specific field (e.g. OpenAI `function_call`, Google tool spec)
+2. if the model decides to call a tool, it will returns a *structured tool call* data field in response
+3. The framework runtime will executes the actual function body
+4. The framework will send back the function exec result to model, to continue the conversation
+
 
 
 # Vendor
