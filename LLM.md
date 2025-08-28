@@ -22,3 +22,8 @@ Reranker重排序模型
 # Best practices
 - **Start a new conversation for each session**
   - Avoid reusing conversation threads across sessions, as this can reduce accuracy due to unintended context reuse.
+
+# observability and evaluation
+[Comet Opik](https://github.com/comet-ml/opik)
+- natively support google-adk
+
