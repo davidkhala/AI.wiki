@@ -57,3 +57,7 @@ LLM agent
 Workflow agent
 - control the execution flow of other agents in predefined, deterministic patterns without using an LLM for the flow control itself
 - **Predictable execution (Deterministic)**: perfect for structured processes, orchestration
+
+# Tool
+- a specific capability provided to an AI agent, enabling it to perform actions and interact with rest of the world (external systems or data)
+  - like oracle in blockchain world
