@@ -46,4 +46,4 @@ LLM agent
 
 Workflow agent
 - control the execution flow of other agents in predefined, deterministic patterns without using an LLM for the flow control itself
-- perfect for structured processes needing **predictable execution**.
+- perfect for structured processes needing **predictable execution** (Deterministic).
