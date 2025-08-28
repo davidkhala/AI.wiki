@@ -10,8 +10,8 @@
 ## LangChain
 - 简单的线性任务流
 ### LangGraph
-
 - part of LangChain ecosystem
+- foundation of Klarna, Replit, Elastic
 
 Feats
 - 流程编排：支持状态管理，条件分支，循环，并行，错误处理与恢复
