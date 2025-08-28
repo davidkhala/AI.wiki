@@ -34,6 +34,8 @@ Feats
   - for fast prototype
 ## [smolagents](https://github.com/huggingface/smolagents)
 
+## CrewAI
+## LlamaIndex
 
 ## [Microsoft semantic-kernel](https://github.com/microsoft/semantic-kernel)
 
