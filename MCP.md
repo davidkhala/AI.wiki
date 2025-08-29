@@ -19,7 +19,7 @@ Model Context Protocol (MCP) is an open standard that enables AI models to inter
 - [GitHub](https://github.com/davidkhala/github/wiki/MCP)
 - [Community wishlist](https://github.com/microsoft/vscode-docs/issues/8524)
 
-[google: MCP Toolbox for Databases](https://github.com/googleapis/genai-toolbox)
+[MCP Toolbox for Databases](https://github.com/davidkhala/google/wiki/MCP#mcp-toolbox-for-databases)
 
 
 ## MCP client
