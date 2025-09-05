@@ -12,3 +12,7 @@ Welcome to the AI wiki!
 https://developer.chrome.com/docs/ai/built-in
 > Even the smallest models are about thousand times bigger than the [median web page size](https://almanac.httparchive.org/en/2022/page-weight#request-bytes)  
 > Models can range from ?0 to ?00 MB.
+
+You still have to engineering as before
+
+<img width="617" height="350" alt="image" src="https://github.com/user-attachments/assets/b0b08c57-8e65-4c16-9ef3-6edc6d3b720a" />
