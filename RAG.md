@@ -9,3 +9,8 @@ No commercial offering
 - [open source](https://github.com/infiniflow/ragflow)
 - [demo web](https://demo.ragflow.io/)
 
+requirements
+- hardware: 4 cores, 16 GB memory, 50GB storage
+- software: 
+  - Docker 24.x
+  - [gVisor](https://gvisor.dev/docs/): required by code executor (sandbox) feature
