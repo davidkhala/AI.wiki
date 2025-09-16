@@ -11,3 +11,5 @@ scalable deployment of model
 - HADR
 - Model Registry
 
+# AI Model Inference
+The REST API of model
