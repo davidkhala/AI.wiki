@@ -27,3 +27,7 @@ Reranker重排序模型
 [Comet Opik](https://github.com/comet-ml/opik)
 - natively support google-adk
 
+# variant
+naming
+- `*-instruct`
+  - no system prompt: 因此没有多轮对话
