@@ -16,3 +16,7 @@ https://developer.chrome.com/docs/ai/built-in
 You still have to engineering as before
 
 <img width="617" height="350" alt="image" src="https://github.com/user-attachments/assets/b0b08c57-8e65-4c16-9ef3-6edc6d3b720a" />
+
+# Ref
+- [ML index](https://github.com/davidkhala/ml)
+
