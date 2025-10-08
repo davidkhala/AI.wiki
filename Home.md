@@ -19,6 +19,8 @@ You still have to engineering as before
 
 # Ref
 - [ML index](https://github.com/davidkhala/ml)
+- [AI on AliCloud](https://github.com/davidkhala/aliCloud/wiki/AI)
+
 ## AWS insights
 [Business Brief](https://pages.awscloud.com/rs/112-TZM-766/images/GC-400_6%20steps_eBook_Final_EN.pdf?trk=96c03acb-e4ab-483c-b055-dd827174bba8&sc_channel=em&mkt_tok=MTEyLVRaTS03NjYAAAGRspTNJsDjkdSwBGDSwXCImeW2QvKwQnP2_Zm_V8tAFd0ppdeKsAvgmqRMumRZM2pv5x4xRPpmLHhhaRLnRvfElIN1mbiMcwbJn-YFIoWiCamWWLeiXQ)
 
