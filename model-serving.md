@@ -13,3 +13,9 @@ scalable deployment of model
 
 # AI Model Inference
 The REST API of model
+
+# vendor: openrouter
+Limit
+- embedding models are not currently supported.
+  - embedding model not available
+  - No embedding endpoints in OpenRouter's API
