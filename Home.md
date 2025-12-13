@@ -17,6 +17,8 @@ You still have to engineering as before
 
 <img width="617" height="350" alt="image" src="https://github.com/user-attachments/assets/b0b08c57-8e65-4c16-9ef3-6edc6d3b720a" />
 
+> AI systems can sometimes make decisions that are difficult to interpret, leading to a lack of transparency and accountability
+
 # Ref
 - [ML index](https://github.com/davidkhala/ml)
 - [AI on AliCloud](https://github.com/davidkhala/aliCloud/wiki/AI)
