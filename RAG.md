@@ -3,14 +3,14 @@
 Retrieving information from documents 
 
 
-# Web as document
-## You.com
+## Vendor: Web as document
+### You.com
 YouChat: 最早把LLM和网络搜索结合的聊天机器人 (2022)
 
-## Snowflake Neeva
+### Snowflake Neeva
 https://www.neeva.ai/
 
-
+## Vendor: Platform
 ## RAGflow
 No commercial offering
 - [open source](https://github.com/infiniflow/ragflow)
