@@ -11,7 +11,7 @@ YouChat: 最早把LLM和网络搜索结合的聊天机器人 (2022)
 https://www.neeva.ai/
 
 ## Vendor: Platform
-## RAGflow
+### RAGflow
 No commercial offering
 - [open source](https://github.com/infiniflow/ragflow)
 - [demo web](https://demo.ragflow.io/)
