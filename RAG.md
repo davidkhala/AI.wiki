@@ -10,6 +10,12 @@ YouChat: 最早把LLM和网络搜索结合的聊天机器人 (2022)
 ### Snowflake Neeva
 https://www.neeva.ai/
 
+### Tavily
+
+### Exa
+
+
+
 ## Vendor: Platform
 ### RAGflow
 No commercial offering
