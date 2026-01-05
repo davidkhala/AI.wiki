@@ -4,6 +4,13 @@ Retrieving information from documents
 
 
 # Vendor
+## You.com
+YouChat: 最早把LLM和网络搜索结合的聊天机器人 (2022)
+
+## SalesForce Neeva
+https://www.neeva.ai/
+
+
 ## RAGflow
 No commercial offering
 - [open source](https://github.com/infiniflow/ragflow)
