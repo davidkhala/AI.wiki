@@ -7,6 +7,8 @@ Retrieving information from documents
 ### You.com
 YouChat: 最早把LLM和网络搜索结合的聊天机器人 (2022)
 
+[pricing](https://you.com/pricing)
+
 ### Snowflake Neeva
 https://www.neeva.ai/
 
