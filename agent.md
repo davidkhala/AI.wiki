@@ -46,6 +46,7 @@ lightweight Java Agent framework (anotation)
 - [smolagents](https://github.com/huggingface/smolagents)
 - CrewAI
 - opencode
+  - tags: code agent, MCP client, CLI, Desktop App
 
 # Tool
 enable AI agent to perform actions and interact with rest of the world (external systems or data)
