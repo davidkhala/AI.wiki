@@ -45,8 +45,16 @@ lightweight Java Agent framework (anotation)
 - OpenAI Swarm
 - [smolagents](https://github.com/huggingface/smolagents)
 - CrewAI
-- opencode
-  - tags: code agent, MCP client, CLI, Desktop App
+### opencode
+- tags: code agent, MCP client, CLI, Desktop App
+
+History
+- created by Anomaly
+  - Built by neovim users and terminal.shop creators
+  - First released at 14 May, 2024
+- as an open-source alternative to Claude Code                                                                                                                                                                               
+  - Focus on terminal-based interfaces(TUI) and client/server architecture    
+
 
 # Tool
 enable AI agent to perform actions and interact with rest of the world (external systems or data)
