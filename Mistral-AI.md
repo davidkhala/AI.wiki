@@ -1,7 +1,12 @@
 - Founded in April 2023, French
 - provide open-source models and close-source model APIs
 
+
 [Portal](https://console.mistral.ai/home)
+
+
+# blog
+[compete with Meta LLaMa](https://iamistral.com/vs-llama-ai/)
 
 
 # API Pricing
