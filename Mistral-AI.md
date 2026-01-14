@@ -10,4 +10,11 @@ Websearch
 
 
 [model pricing](https://mistral.ai/pricing#api-pricing)
-- OCR $1 / 1000 pages
+
+## Example
+OCR:
+- model price: + $ 0.0001 per page 
+- Libraries Tools price
+  - + $0.003 per page
+  - + $0.01 /per call
+
