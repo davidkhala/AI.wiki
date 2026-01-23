@@ -4,5 +4,7 @@
 - [Web](https://huggingface.co/)
 
 # Pricing
-Pro
-- 
+Pro: $9 per month
+- 8× ZeroGPU quota
+  - **Free shared H100 for your hf spaces**
+  - requested by code only, not configurable in settings
