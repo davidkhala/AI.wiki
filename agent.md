@@ -1,7 +1,3 @@
-
-
-
-
 # Types
 LLM agent
 - utilize Large Language Models (LLMs) as their core engine to understand natural language, reason, plan, generate responses
@@ -50,18 +46,3 @@ lightweight Java Agent framework (anotation)
 
 
 
-# Tool
-enable AI agent to perform actions and interact with rest of the world (external systems or data)
-- like oracle in blockchain world
-- tools execute specific, developer-defined logic. 
-  - They do not possess their own independent reasoning capabilities like the agent's core LLM.
-
-How Does an Agent Let a Model Use Tools?
-1. The function signature is sent to model
-  - function body itself is not sent to the model
-  - signature is also known as **function schema**, **tool specification**
-    - It includes tool's name, desc, params(types,optional,mandatory)
-  - the signature is embedded in *system prompt* or in other specific field (e.g. OpenAI `function_call`, Google tool spec)
-2. if the model decides to call a tool, it will returns a *structured tool call* data field in response
-3. The agent runtime will executes the actual function body
-4. The agent will send back the function exec result to model, to continue the conversation
