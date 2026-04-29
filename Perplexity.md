@@ -15,5 +15,11 @@ Managed Agent runtime, cloudclaw (released in 2026 Feb 25)
 
 
 # Desktop App: Comet Browser
+Innovate
+- Comet Assistant 会使用当前页面和相关浏览历史记录来回答您的问题。
+
+
 [Download](https://www.perplexity.ai/download-comet)
+
+
 
