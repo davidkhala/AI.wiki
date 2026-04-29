@@ -8,3 +8,7 @@ Innovation:
 Agent runtime, claw-alike (released in 2026 Feb 25)
 - It runs in an isolated Linux cloud environment (2 vCPU, 8GB RAM), pre-installed with standard development tools like Python and Node.js.
 
+
+# App: Comet Browser
+[Download](https://www.perplexity.ai/download-comet)
+
