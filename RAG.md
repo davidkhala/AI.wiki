@@ -1,9 +1,10 @@
 # Retrieval-Augmented Generation
 > Is a total turn back for general purpose AI
 Retrieving information from documents 
-
+- pioneered by LangChain, LlamaIndex
+- The thesis: [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401)
 ## Query Rewriting
-- aka. 关键词提取，子查询
+关键词提取，子查询
 
 Dify内部有一个Retrieval Query Optimization Prompt，如下
 ```
