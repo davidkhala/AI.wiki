@@ -49,3 +49,7 @@ requirements
 - software: 
   - Docker 24.x
   - [gVisor](https://gvisor.dev/docs/)：required by code executor (sandbox) feature
+
+### MaxKB
+[open source](https://github.com/1panel-dev/MaxKB/)
+- powered by Fit2Cloud 
