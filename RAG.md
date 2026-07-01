@@ -54,5 +54,6 @@ requirements
 [open source](https://github.com/1panel-dev/MaxKB/)
 - powered by Fit2Cloud
 ### [OpenRAG](https://www.openr.ag/)
-IBM community 
+- IBM community
+
 - blog: https://developer.ibm.com/tutorials/nvidia-dgx-spark-openrag/
