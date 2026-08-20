@@ -7,6 +7,7 @@ Moravec's paradox (1980)
 - 归为感知但复杂：computer vision, 常识推理
 - 解决方案：具身智能
 
+> AI moves fast. Infrastructure doesn't. ---- IBM Institute for Business Value
 
 
 
