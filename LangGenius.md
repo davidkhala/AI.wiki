@@ -1,4 +1,3 @@
-# langgenius
 
 [Github Org](https://github.com/langgenius)
 - found by former Tencent Cloud DevOps team members
